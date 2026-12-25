@@ -25,9 +25,11 @@ groups and gate who may sign in. The local owner link keeps working beside it as
 Use Node 26.15.1 or later. From this checkout, install dependencies and register the folder with a running Pi:
 
 ```sh
-npm install --ignore-scripts
+npm install --ignore-scripts --omit=dev --legacy-peer-deps
 pi-roam plugin install "$PWD"
 ```
+
+Pi Roam supplies its own runtime API. The install above skips development dependencies and avoids asking npm to download the Pi Roam peer package.
 
 Keep the checkout in place. After changing the source, run `pi-roam apply`. This is a preview release.
 
@@ -145,4 +147,4 @@ boots a real Pi (`testServer`) with the installed sign-in plugin and reconciles 
 
 ## Development
 
-Run `npm test` and `pi-roam plugin check .` with Pi Roam 1.10.0 installed.
+Run `pi-roam plugin check .` after installing the runtime dependencies. To run `npm test`, use the Node runtime from Pi Roam 1.10.0 and make its installed `@earendil-works/pi-roam` package available in the checkout’s `node_modules` so Node can load the test harness.

@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.1]
+
+- Document installing runtime dependencies against an existing Pi Roam installation. Pi Roam 1.10.0 is not available from public npm.
+
 ## [0.1.0]
 
 - The settings also read from the Pi's config file `oidc.sign-in.json` (Pi folder, device policy above it), under
