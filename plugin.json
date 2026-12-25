@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "oidc.sign-in",
+	"version": "0.1.0",
+	"title": "OIDC sign-in",
+	"description": "Sign people in with an outside OIDC provider (Zitadel, Keycloak, Authelia): code + PKCE, subject-to-person mapping, claim-to-group mapping, roster reconciliation and JIT provisioning."
+}
